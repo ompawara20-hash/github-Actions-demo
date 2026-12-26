@@ -1,5 +1,7 @@
 services:
   my-app:
-    image: my-app-image
+    image: YOUR_DOCKERHUB_USERNAME/ci-pipeline-repository:ci-app
+    container_name: ci-app-container
     ports:
       - "8081:8080"
+    restart: unless-stopped
